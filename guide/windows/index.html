@@ -492,8 +492,12 @@
 <!-- ================= 3. Installing ================= -->
 <section id="install">
   <h2 class="sec"><span class="num">3</span>Installing Say It</h2>
-  <p class="sec-intro">Say It installs just for your Windows account — no administrator password needed — and keeps itself up to date afterwards.</p>
+  <p class="sec-intro">Say It installs just for your Windows account — no administrator password needed — and keeps itself up to date afterwards. There are two ways to get it; pick one, not both.</p>
 
+  <h3>From the Microsoft Store</h3>
+  <p>Open <a href="https://apps.microsoft.com/detail/9NMN99P2CC6S">Say It - Voice Dictation in the Microsoft Store</a> and install it from there. This is the simplest way: Windows doesn't show a “Windows protected your PC” warning, and the Store takes care of updates. New features can arrive in the Store version a little later than in the direct download. When it's installed, start <span class="ui">Say It</span> from the Start menu and the <a href="#first-launch">welcome guide</a> opens.</p>
+
+  <h3>With the installer</h3>
   <ol class="steps">
     <li>
       <strong>Download the installer.</strong><br>
@@ -511,7 +515,7 @@
 
   <div class="callout warn">
     <p class="label">About the “Windows protected your PC” message</p>
-    <p>Windows shows this for apps from publishers it doesn't know yet. Say It isn't code-signed, so Windows can't show a verified publisher name; <span class="ui">More info → Run anyway</span> installs it normally. On <strong>work or school PCs</strong> managed by an IT department, policies may block unsigned apps completely — the installer or Say It itself then won't open (“Access is denied” or “This app has been blocked”). Ask your IT department in that case.</p>
+    <p>Windows shows this for apps from publishers it doesn't know yet. The direct download isn't code-signed, so Windows can't show a verified publisher name; <span class="ui">More info → Run anyway</span> installs it normally. On <strong>work or school PCs</strong> managed by an IT department, policies may block unsigned apps completely — the installer or Say It itself then won't open (“Access is denied” or “This app has been blocked”). Ask your IT department in that case.</p>
   </div>
 
   <div class="callout tip">
@@ -830,6 +834,7 @@
     <li><span class="ui">Check for updates…</span> in the tray menu checks immediately.</li>
     <li>Your settings, dictionary, history and speech model are kept across updates.</li>
   </ul>
+  <p>If you installed Say It from the <strong>Microsoft Store</strong>, the Store updates it instead, and the steps above don't apply.</p>
 </section>
 
 <!-- ================= 15. Privacy ================= -->
@@ -853,7 +858,7 @@
     <tr><td>The app itself</td><td><span class="path">%LOCALAPPDATA%\SayIt</span></td></tr>
     <tr><td>API key</td><td>Windows Credential Manager → Windows Credentials → <code>SayIt.anthropic</code></td></tr>
   </table></div>
-  <p>Paste any of these paths into File Explorer's address bar to open them.</p>
+  <p>Paste any of these paths into File Explorer's address bar to open them. They apply to the direct download; Windows keeps the Microsoft Store version's files in the app's own private folder.</p>
 </section>
 
 <!-- ================= 16. Troubleshooting ================= -->
@@ -863,7 +868,7 @@
 
   <h3>Installing &amp; starting</h3>
   <details><summary>“Windows protected your PC” when running the installer</summary><div>
-    <p>Click <span class="ui">More info</span>, then <span class="ui">Run anyway</span>. Windows shows this for apps from publishers it doesn't recognise yet.</p>
+    <p>Click <span class="ui">More info</span>, then <span class="ui">Run anyway</span>. Windows shows this for apps from publishers it doesn't recognise yet. The <a href="https://apps.microsoft.com/detail/9NMN99P2CC6S">Microsoft Store version</a> installs without this message.</p>
   </div></details>
   <details><summary>“Access is denied” or “This app has been blocked” (work PCs)</summary><div>
     <p>Your organisation's security policy blocks apps that aren't on its approved list. Only your IT department can allow Say It.</p>
@@ -929,7 +934,7 @@
   <h2 class="sec"><span class="num">17</span>Uninstalling</h2>
   <ol class="steps">
     <li>Open <span class="ui">Settings → Apps → Installed apps</span>, find <span class="ui">Say It</span>, click <span class="ui">…</span> and choose <span class="ui">Uninstall</span>. This removes the app, its Start menu shortcut and the sign-in entry.</li>
-    <li>Optional — to remove your data too, delete the folders <span class="path">%APPDATA%\Say It</span> and <span class="path">%LOCALAPPDATA%\Say It</span>, and remove <code>SayIt.anthropic</code> in <span class="ui">Credential Manager → Windows Credentials</span>.</li>
+    <li>Optional — to remove your data too (the Microsoft Store version's files are removed for you), delete the folders <span class="path">%APPDATA%\Say It</span> and <span class="path">%LOCALAPPDATA%\Say It</span>, and remove <code>SayIt.anthropic</code> in <span class="ui">Credential Manager → Windows Credentials</span>.</li>
   </ol>
 </section>
 
